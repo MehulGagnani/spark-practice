@@ -6,3 +6,5 @@ print("Job started")
 
 df = spark.range(10)
 df.show()
+
+print("Feature added")
